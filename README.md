@@ -4,15 +4,15 @@
 
 ## Libraries
 
-    - NumPy
-    - Pandas
-    - PyJanitor
-    - Matplotlib
-    - Seaborn
+- NumPy
+- Pandas
+- PyJanitor
+- Matplotlib
+- Seaborn
 
 ## Topics Covered
 
-    - (TODO)
+- (TODO)
 
 ## Purpose
 
