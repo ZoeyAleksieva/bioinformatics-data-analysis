@@ -1,11 +1,16 @@
 # Bioinformatics Data Analysis
 
+This is a learning project that follows the lessons in the free Python for Biologists course by ComputingLifeSci. It combines the lessons from Module 1 and Module 1 Extended and visualizes them using Jupyter notebooks. 
+
+The sample data and majority of the code were lifted from the course. The information in the markdown cells follows the content in the lessons but is written in my own words to help me understand and remember the concepts.
+
 (TODO)
+The sample data in this analysis was taken from ComputingLifeSci - Python for Biologists - Module 1 
 
 ## Libraries
 
-- NumPy
 - Pandas
+- NumPy
 - PyJanitor
 - Matplotlib
 - Seaborn

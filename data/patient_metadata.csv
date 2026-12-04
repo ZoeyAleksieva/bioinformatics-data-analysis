@@ -1,0 +1,13 @@
+patient_id,sample_id,age,sex,treatment_arm,crp_level,survival_days,event_status
+
+PT-01,S01_ctrl,58,F,Control,3.2,1200,0
+
+PT-02,S02_ctrl,62,M,Control,2.9,1150,0
+
+PT-03,S03_ctrl,55,F,Control,3.5,980,1
+
+PT-04,S04_treat,61,M,Treatment,8.1,420,1
+
+PT-05,S05_treat,59,F,Treatment,7.8,510,1
+
+PT-06,S06_treat,64,M,Treatment,8.5,365,1
