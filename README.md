@@ -2,7 +2,7 @@
 
 This is a learning project that follows the lessons in the free Python for Biologists course by [ComputingLifeSci](https://computinglifesci.com/courses/python-for-biologists/overview-3). The course covers the same 5 libraries in Module 1 and Module 1 Extended. The course doesn't fully explain all the code nor shows the expected outputs. The Jupyter notebooks in this project include additional explanations and aim to organize the information I've learned by combining the lessons in Module 1 and Module 1 Extended. It makes the lessons easier to understand since you can see the output of each code block and the figures being generated.
 
-The sample data and majority of the code were lifted from the course (with some minor tweaks to fix errors and outdated functions). The information in the markdown cells and comments is a combination of the content in the lessons plus additional information I gathered online plus and it functions to help me understand and remember the concepts better.
+The sample data and majority of the code were lifted from the course (with some minor tweaks to fix errors and outdated functions). The information in the markdown cells and comments is a combination of the content in the lessons plus additional information I gathered online and it functions to help me understand and remember the concepts better.
 
 ## Libraries
 
